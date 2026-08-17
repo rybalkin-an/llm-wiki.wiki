@@ -17,7 +17,7 @@ Being read and filed in full depth, one part per round, per Aleksei's direction 
 | 4 | OPC-10000-4.md | Services | 1.05.07 | 2026-04-15 | ✅ ingested |
 | 5 | OPC-10000-5.md | Information Model | 1.05.06 | 2025-10-22 | ✅ ingested |
 | 6 | OPC-10000-6.md | Mappings | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 7 | OPC-10000-7.md | Profiles | | | not yet |
+| 7 | OPC-10000-7.md | Profiles | 1.05.02 | 2022-11-01 | ✅ ingested |
 | 8 | OPC-10000-8.md | Data Access | | | not yet |
 | 9 | OPC-10000-9.md | Alarms and Conditions | | | not yet |
 | 10 | OPC-10000-10.md | Programs | 1.05.00 | 2021-10-15 | not yet |
@@ -50,6 +50,7 @@ Foundation: Parts 1–5 (Overview, Security, AddressSpace, Services, Information
 - [[OPC-UA-Services]] — from Part 4
 - [[OPC-UA-InformationModel]] — from Part 5
 - [[OPC-UA-Mappings]] — from Part 6
+- [[OPC-UA-Profiles]] — from Part 7
 
 ## Notes
 
