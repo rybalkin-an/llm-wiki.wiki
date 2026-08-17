@@ -5,7 +5,7 @@ Platform-independent standard for industrial information exchange — from plant
 ## Two complementary interaction models
 
 - **ClientServer** — request/response Services plus Subscriptions for async Notifications. A Client calls a Server; Servers can themselves act as Clients of other Servers (peer-to-peer or layered/chained aggregation).
-- **PubSub** — Publishers send messages to a Message Oriented Middleware without knowing who (if anyone) subscribes; Subscribers express interest without knowing the Publisher. Decoupled, used for high-speed real-time dissemination, edge-to-cloud streaming, and peer-to-peer controller communication. Detailed in Part 14 — see [[OPC-UA-PubSub]] (not yet written).
+- **PubSub** — Publishers send messages to a Message Oriented Middleware without knowing who (if anyone) subscribes; Subscribers express interest without knowing the Publisher. Decoupled, used for high-speed real-time dissemination, edge-to-cloud streaming, and peer-to-peer controller communication. Full detail in [[OPC-UA-PubSub]] (Part 14).
 
 Both models share the same underlying Information Model — a typical pattern is ClientServer for configuration/control/on-demand access, PubSub for the continuous real-time data stream.
 
@@ -46,11 +46,13 @@ DataEncoding (Binary/XML/JSON) × SecurityProtocol × TransportProtocol (opc.tcp
 - **MonitoredItem** — Client-created entities that sample a Variable/Attribute/EventNotifier and generate Notifications on change; each is assigned to a Subscription and has its own sample rate and filter
 - **Subscription** — Server-side endpoint that periodically publishes queued Notifications to a Client; survives independently of the Client Session that created it (a second/redundant Client can pick up the same Subscription); has a renewable lifetime and keep-alive/sequence-number-based loss detection
 
-## PubSub mechanics (Part 14 preview)
+## PubSub mechanics
 
 `DataSet` (named data values) → `DataSetMessage` (immutable payload) → `NetworkMessage` (payload + routing/security/filtering headers). Two Message Oriented Middleware variants:
-- **Broker-less** — network-routed datagrams (e.g. UDP multicast)
-- **Broker-based** — standard messaging protocols (AMQP, MQTT) via a Broker, which may translate between Publisher/Subscriber protocols
+- **Broker-less** — network-routed datagrams (e.g. UDP multicast, raw Ethernet, DTLS-secured unicast)
+- **Broker-based** — standard messaging protocols (MQTT), via a Broker, which may translate between Publisher/Subscriber protocols
+
+Full detail — key/delta frames, message vs. transport security, the PubSubState machine, transport mappings — in [[OPC-UA-PubSub]] (Part 14).
 
 ## Global services (centralized, cross-Application concerns)
 
@@ -61,7 +63,7 @@ Optional, centralized services that become valuable once a system has more than 
 - **Authorization services** — delegate user auth/role assignment to an external server (e.g. OAuth2), roles in Part 18
 - **Device Onboarding** — verify device authenticity before network provisioning — Part 21
 - **Alias Names** — well-known lookup name ("Tag Name") for any Node, aggregable across Servers — Part 17
-- **Security Key Service (SKS)** — manages keys securing PubSub messages, may be centralized across a Publisher/Subscriber group — Part 14
+- **Security Key Service (SKS)** — manages keys securing PubSub messages, may be centralized across a Publisher/Subscriber group — see [[OPC-UA-PubSub]] (Part 14)
 
 ## Redundancy
 

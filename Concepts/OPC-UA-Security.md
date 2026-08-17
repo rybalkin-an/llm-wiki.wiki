@@ -25,7 +25,7 @@ Notable mitigations:
 
 ## PubSub security
 
-Two variants (detailed further in [[OPC-UA-PubSub]], not yet written):
+Two variants (detailed further in [[OPC-UA-PubSub]]):
 - **Broker-less** — Confidentiality/Integrity via Symmetric Encryption + signatures; SymmetricKeys distributed by a **Security Key Service (SKS)** to a **SecurityGroup** of Publishers/Subscribers. Everyone in a SecurityGroup trusts everyone else — any member can publish or decode. Keep groups small/scoped (e.g. one controller + one HMI, not many HMIs sharing one group) to limit blast radius of a compromised member.
 - **Broker-based** — same shared-SymmetricKey option available; if not used, the Broker itself sees plaintext, creating man-in-the-middle risk.
 - Key rotation: typically ≥2 hours for ClientServer SymmetricKeys, ~1 hour (or more often) for PubSub given higher message rates.
