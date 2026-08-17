@@ -20,7 +20,7 @@ A parallel `LldpInformationType` subtree exposes the Link Layer Discovery Protoc
 
 ## AddressSpace entry points
 
-A fixed browse path standardizes where all of this lives: `Server.Resources` (general device-resource entry point, reused by [[OPC-UA-FileTransfer]]/[[OPC-UA-DeviceOnboarding]]-style Device modeling) → `Communication` folder → `NetworkInterfaces` / `Streams` (split into `TalkerStreams`/`ListenerStreams`) / `MappingTables` / `LLDP`. Keeping TSN streams and any future DetNet flows in separate folders is called out as a forward-compatibility recommendation, not yet a hard requirement.
+A fixed browse path standardizes where all of this lives: `Server.Resources` (general device-resource entry point, also reused by [[OPC-UA-DeviceOnboarding]]-style Device modeling) → `Communication` folder → `NetworkInterfaces` / `Streams` (split into `TalkerStreams`/`ListenerStreams`) / `MappingTables` / `LLDP`. Keeping TSN streams and any future DetNet flows in separate folders is called out as a forward-compatibility recommendation, not yet a hard requirement.
 
 ## Skipped as reference detail
 

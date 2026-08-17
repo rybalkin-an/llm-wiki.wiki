@@ -62,6 +62,8 @@ ReferenceType hierarchy (all standard ones are subtypes of the abstract root `Re
 - `HasEventSource` / `HasNotifier` — wire up which Nodes report which Events (see EventTypes below); the Server Object is always an implicit root notifier for everything.
 - **NonHierarchicalReferences** (abstract) → `HasTypeDefinition` (Object/Variable → its Object/VariableType, exactly one per instance), `HasModellingRule`, `HasEncoding`, `GeneratesEvent`/`AlwaysGeneratesEvent`, `HasInterface`, `HasAddIn`, `IsDeprecated`, and a newer cluster for **DataTypeRefinement** (`HasDataTypeRefinement`, `UsesDataTypeRefinement`, `HasFieldDescription` and its `...SetMandatory`/`IsDisabledOptionalField` subtypes) and **SubtypeRestriction** (`UsesSubtypeRestriction`, `AllowedSubtype`) — mechanisms to narrow which subtypes/fields a specific Variable instance is allowed to carry, layered on top of a Structured DataType without changing its wire encoding.
 
+[[OPC-UA-CommonReferenceTypes]] (Part 23) extends this same hierarchy with a further batch of reusable ReferenceTypes (execution, control/dependency, physical hardware, cross-model equivalence) meant to stop companion specs from each inventing their own near-duplicates, plus a ReferenceDescription mechanism for attaching metadata to a Reference.
+
 ## DataType model
 
 - **Built-in** (fixed set — Int32, Double, Boolean, String, NodeId, StatusCode, etc.) — encoding is universally known, never exposed in the AddressSpace.

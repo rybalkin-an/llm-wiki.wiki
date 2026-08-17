@@ -18,11 +18,11 @@ The set of information a Server exposes to Clients, modeled as a graph — not j
 - **Reference** — named, typed pointer from one Node to another (e.g. "A contains B"); ReferenceTypes give References their semantics.
 - **View** — a Server-defined subset of the AddressSpace, used to restrict what's visible/navigable for a given Client use case. Default View = entire AddressSpace.
 
-Full detail is in [[OPC-UA-AddressSpace-Model]] (Part 3).
+Full detail is in [[OPC-UA-AddressSpace-Model]] (Part 3). A further batch of reusable ReferenceTypes shared across companion specs (execution, control/dependency, physical hardware, cross-model equivalence), plus a mechanism for attaching metadata to a Reference, is detailed in [[OPC-UA-CommonReferenceTypes]] (Part 23).
 
 ## Object model
 
-Objects represent physical or abstract system elements (a sensor, a subsystem) in terms of their Variables, Methods, and Events, plus relationships to other Objects. ObjectTypes provide type definitions (subclassable, definable by standards bodies, vendors, or end users), letting Clients with no preprogrammed knowledge discover data formats at runtime via the AddressSpace. The standardized skeleton every Server exposes (Root/Objects/Types/Views, the Server Object's capabilities and diagnostics) is detailed in [[OPC-UA-InformationModel]] (Part 5). The instrumentation-specific VariableTypes built on top of this (analog/discrete/array DataItems, engineering units, data-quality codes) are detailed in [[OPC-UA-DataAccess]] (Part 8). Industrial alarm management (Conditions, Acknowledgement, Shelving, the Alarm type catalog) is detailed in [[OPC-UA-AlarmsAndConditions]] (Part 9). Moving whole files (configs, firmware) through the AddressSpace via a Method-driven FileType, rather than one oversized Variable, is detailed in [[OPC-UA-FileTransfer]] (Part 20).
+Objects represent physical or abstract system elements (a sensor, a subsystem) in terms of their Variables, Methods, and Events, plus relationships to other Objects. ObjectTypes provide type definitions (subclassable, definable by standards bodies, vendors, or end users), letting Clients with no preprogrammed knowledge discover data formats at runtime via the AddressSpace. The standardized skeleton every Server exposes (Root/Objects/Types/Views, the Server Object's capabilities and diagnostics) is detailed in [[OPC-UA-InformationModel]] (Part 5). The instrumentation-specific VariableTypes built on top of this (analog/discrete/array DataItems, engineering units, data-quality codes) are detailed in [[OPC-UA-DataAccess]] (Part 8). Industrial alarm management (Conditions, Acknowledgement, Shelving, the Alarm type catalog) is detailed in [[OPC-UA-AlarmsAndConditions]] (Part 9). Moving whole files (configs, firmware) through the AddressSpace via a Method-driven FileType, rather than one oversized Variable, is detailed in [[OPC-UA-FileTransfer]] (Part 20). Exposing the network layer itself — interfaces, Ethernet ports, TSN stream reservation, LLDP topology discovery — as Objects/Interfaces is detailed in [[OPC-UA-BaseNetworkModel]] (Part 22). A standard Calendar/Schedule model for driving Variable writes or Method calls at specific times or dates is detailed in [[OPC-UA-Scheduler]] (Part 24). Collapsing a whole AddressSpace subtree into one atomically-read/written Structure Value is detailed in [[OPC-UA-ObjectSerialization]] (Part 25). Standard diagnostic log retrieval, including OpenTelemetry-style distributed tracing, is detailed in [[OPC-UA-LogObject]] (Part 26).
 
 ## Security model
 
@@ -61,7 +61,7 @@ Optional, centralized services that become valuable once a system has more than 
 - **Certificate management** — centralized X.509 trust/revocation/renewal, via Pull (app polls the CertificateManager) or Push (CertificateManager calls the app) models
 - **KeyCredential management** — centralized identifier+secret management for external entity access
 - **Authorization services** — delegate user auth/role assignment to an external server (e.g. OAuth2), roles in Part 18
-- **Device Onboarding** — verify device authenticity before network provisioning — Part 21
+- **Device Onboarding** — verify device authenticity before network provisioning — see [[OPC-UA-DeviceOnboarding]] (Part 21)
 - **Alias Names** — well-known lookup name ("Tag Name") for any Node, aggregable across Servers — see [[OPC-UA-AliasNames]] (Part 17)
 - **Security Key Service (SKS)** — manages keys securing PubSub messages, may be centralized across a Publisher/Subscriber group — see [[OPC-UA-PubSub]] (Part 14)
 

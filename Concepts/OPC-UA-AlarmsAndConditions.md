@@ -35,7 +35,7 @@ Because a new Subscription only sees *future* transitions, a Client must call th
 
 ## ConditionClasses
 
-An orthogonal classification axis (not a subtype hierarchy of the Condition itself) so a Client can filter by *domain* regardless of which ConditionType is used: `ProcessConditionClassType`, `MaintenanceConditionClassType`, `SystemConditionClassType`, `SafetyConditionClassType`, `HighlyManagedAlarmConditionClassType`, `TrainingConditionClassType`, `StatisticalConditionClassType`, `TestingConditionClassType` — set via the `ConditionClassId` Property.
+An orthogonal classification axis (not a subtype hierarchy of the Condition itself) so a Client can filter by *domain* regardless of which ConditionType is used: `ProcessConditionClassType`, `MaintenanceConditionClassType`, `SystemConditionClassType`, `SafetyConditionClassType`, `HighlyManagedAlarmConditionClassType`, `TrainingConditionClassType`, `StatisticalConditionClassType`, `TestingConditionClassType` — set via the `ConditionClassId` Property. [[OPC-UA-LogObject]] (Part 26) adds one more to this axis, `LogEntryConditionClassType` — any Event classified with it (or a SubConditionClassId of it) gets automatically collected into a LogObject as a LogRecord, letting PLC-program-generated Conditions land in a standard diagnostic log without any Server-code awareness of them.
 
 ## StateMachine effects on Alarms
 
