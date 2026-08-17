@@ -20,4 +20,4 @@ Because `MultiStateValueDiscreteType`'s `EnumValues` ([[OPC-UA-DataAccess]]) is 
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 19: Dictionary Reference)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 19: Dictionary Reference) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-19/full)

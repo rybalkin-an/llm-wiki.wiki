@@ -9,34 +9,34 @@ Being read and filed in full depth, one part per round, per Aleksei's direction 
 
 ## Parts
 
-| # | File | Title | Version | Published | Status |
-|---|------|-------|---------|-----------|--------|
-| 1 | OPC-10000-1.md | Overview and Concepts | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 2 | OPC-10000-2.md | Security Model | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 3 | OPC-10000-3.md | Address Space Model | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 4 | OPC-10000-4.md | Services | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 5 | OPC-10000-5.md | Information Model | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 6 | OPC-10000-6.md | Mappings | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 7 | OPC-10000-7.md | Profiles | 1.05.02 | 2022-11-01 | ✅ ingested |
-| 8 | OPC-10000-8.md | Data Access | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 9 | OPC-10000-9.md | Alarms and Conditions | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 10 | OPC-10000-10.md | Programs | 1.05.00 | 2021-10-15 | ✅ ingested |
-| 11 | OPC-10000-11.md | Historical Access | 1.05.04 | 2024-10-15 | ✅ ingested |
-| 12 | OPC-10000-12.md | Discovery and Global Services | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 13 | OPC-10000-13.md | Aggregates | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 14 | OPC-10000-14.md | PubSub | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 15 | OPC-10000-15.md | Safety | 1.05.04 | 2024-10-15 | ✅ ingested |
-| 16 | OPC-10000-16.md | State Machines | 1.05.04 | 2024-10-15 | ✅ ingested |
-| 17 | OPC-10000-17.md | Alias Names | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 18 | OPC-10000-18.md | Role-Based Security | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 19 | OPC-10000-19.md | Dictionary Reference | 1.05.03 | 2023-12-31 | ✅ ingested |
-| 20 | OPC-10000-20.md | File Transfer | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 21 | OPC-10000-21.md | Device Onboarding | 1.05.04 | 2024-10-15 | ✅ ingested |
-| 22 | OPC-10000-22.md | Base Network Model | 1.05.04 | 2024-10-15 | ✅ ingested |
-| 23 | OPC-10000-23.md | Common ReferenceTypes | 1.05.02 | 2022-11-01 | ✅ ingested |
-| 24 | OPC-10000-24.md | Scheduler | 1.05.02 | 2022-11-01 | ✅ ingested |
-| 25 | OPC-10000-25.md | Object Serialization | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 26 | OPC-10000-26.md | LogObject | 1.05.07 | 2026-04-15 | ✅ ingested |
+| # | File | Title | Version | Published | Status | Reference |
+|---|------|-------|---------|-----------|--------|-----------|
+| 1 | OPC-10000-1.md | Overview and Concepts | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-1/full) |
+| 2 | OPC-10000-2.md | Security Model | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-2/full) |
+| 3 | OPC-10000-3.md | Address Space Model | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-3/full) |
+| 4 | OPC-10000-4.md | Services | 1.05.07 | 2026-04-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-4/full) |
+| 5 | OPC-10000-5.md | Information Model | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-5/full) |
+| 6 | OPC-10000-6.md | Mappings | 1.05.07 | 2026-04-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-6/full) |
+| 7 | OPC-10000-7.md | Profiles | 1.05.02 | 2022-11-01 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-7/full) |
+| 8 | OPC-10000-8.md | Data Access | 1.05.07 | 2026-04-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-8/full) |
+| 9 | OPC-10000-9.md | Alarms and Conditions | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-9/full) |
+| 10 | OPC-10000-10.md | Programs | 1.05.00 | 2021-10-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-10/full) |
+| 11 | OPC-10000-11.md | Historical Access | 1.05.04 | 2024-10-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-11/full) |
+| 12 | OPC-10000-12.md | Discovery and Global Services | 1.05.07 | 2026-04-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-12/full) |
+| 13 | OPC-10000-13.md | Aggregates | 1.05.07 | 2026-04-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-13/full) |
+| 14 | OPC-10000-14.md | PubSub | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-14/full) |
+| 15 | OPC-10000-15.md | Safety | 1.05.04 | 2024-10-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-15/full) |
+| 16 | OPC-10000-16.md | State Machines | 1.05.04 | 2024-10-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-16/full) |
+| 17 | OPC-10000-17.md | Alias Names | 1.05.07 | 2026-04-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-17/full) |
+| 18 | OPC-10000-18.md | Role-Based Security | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-18/full) |
+| 19 | OPC-10000-19.md | Dictionary Reference | 1.05.03 | 2023-12-31 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-19/full) |
+| 20 | OPC-10000-20.md | File Transfer | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-20/full) |
+| 21 | OPC-10000-21.md | Device Onboarding | 1.05.04 | 2024-10-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-21/full) |
+| 22 | OPC-10000-22.md | Base Network Model | 1.05.04 | 2024-10-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-22/full) |
+| 23 | OPC-10000-23.md | Common ReferenceTypes | 1.05.02 | 2022-11-01 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-23/full) |
+| 24 | OPC-10000-24.md | Scheduler | 1.05.02 | 2022-11-01 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-24/full) |
+| 25 | OPC-10000-25.md | Object Serialization | 1.05.06 | 2025-10-22 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-25/full) |
+| 26 | OPC-10000-26.md | LogObject | 1.05.07 | 2026-04-15 | ✅ ingested | [full text](https://reference.opcfoundation.org/specs/OPC-10000-26/full) |
 
 ## Reading order
 

@@ -28,4 +28,4 @@ The exhaustive enum value tables (`Duplex`, `InterfaceAdminStatus`/`OperStatus`,
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 22: Base Network Model)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 22: Base Network Model) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-22/full)

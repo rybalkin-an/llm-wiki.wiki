@@ -48,4 +48,4 @@ Concretizes [[OPC-UA-Services]]'s Indirect/Direct Authorization Service handshak
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 12: Discovery and Global Services)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 12: Discovery and Global Services) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-12/full)

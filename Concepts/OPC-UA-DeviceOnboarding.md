@@ -41,4 +41,4 @@ The spec explicitly accommodates swapping out its own Ticket/DeviceIdentity mech
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 21: Device Onboarding)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 21: Device Onboarding) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-21/full)

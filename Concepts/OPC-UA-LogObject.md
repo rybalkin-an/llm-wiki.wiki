@@ -24,4 +24,4 @@ Two standard entry points: **`ServerLog`** (child of the Server Object; if prese
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 26: LogObject)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 26: LogObject) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-26/full)

@@ -39,4 +39,4 @@ A standard API (under `ServerConfiguration` from [[OPC-UA-DiscoveryAndGlobalServ
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 18: Role-Based Security)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 18: Role-Based Security) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-18/full)

@@ -93,4 +93,4 @@ The canonical recipe for surviving a dropped connection without losing data, in 
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 4: Services)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 4: Services) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-4/full)

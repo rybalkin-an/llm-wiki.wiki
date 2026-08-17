@@ -36,4 +36,4 @@ Since Programs can drive real control actions, the spec explicitly calls out res
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 10: Programs)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 10: Programs) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-10/full)

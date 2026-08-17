@@ -23,4 +23,4 @@ A subtlety worth remembering: schedule times are always UTC (a `LocalTime` Prope
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 24: Scheduler)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 24: Scheduler) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-24/full)

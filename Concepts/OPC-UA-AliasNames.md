@@ -25,4 +25,4 @@ A newer, still-experimental (per the spec's own editor's note) addition: instead
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 17: Alias Names)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 17: Alias Names) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-17/full)

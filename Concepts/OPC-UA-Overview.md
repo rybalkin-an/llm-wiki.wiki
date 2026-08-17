@@ -71,4 +71,4 @@ Standardized Client, Server, and Network redundancy for high availability/fault 
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 1: Overview and Concepts)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 1: Overview and Concepts) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-1/full)

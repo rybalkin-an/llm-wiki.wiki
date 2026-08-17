@@ -49,4 +49,4 @@ If a Node stops being historized but its history still matters, the Server shoul
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 11: Historical Access)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 11: Historical Access) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-11/full)

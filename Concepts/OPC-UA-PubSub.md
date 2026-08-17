@@ -46,4 +46,4 @@ Publishers/Subscribers that are themselves OPC UA Servers expose their whole Pub
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 14: PubSub)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 14: PubSub) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-14/full)

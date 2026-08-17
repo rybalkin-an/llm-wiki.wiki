@@ -18,4 +18,4 @@ References in OPC UA are deliberately minimal — just SourceNode/TargetNode/Ref
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 23: Common ReferenceTypes)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 23: Common ReferenceTypes) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-23/full)

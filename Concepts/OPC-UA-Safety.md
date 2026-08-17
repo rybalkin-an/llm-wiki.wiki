@@ -51,4 +51,4 @@ Data flow is **unidirectional and point-to-point**: a bidirectional safety excha
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 15: Safety)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 15: Safety) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-15/full)

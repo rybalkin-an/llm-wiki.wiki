@@ -53,4 +53,4 @@ An orthogonal classification axis (not a subtype hierarchy of the Condition itse
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 9: Alarms and Conditions)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 9: Alarms and Conditions) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-9/full)

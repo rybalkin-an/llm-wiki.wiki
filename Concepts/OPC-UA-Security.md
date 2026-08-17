@@ -69,4 +69,4 @@ Traceability between Client and Server audit logs via a shared Client-issued aud
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 2: Security Model)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 2: Security Model) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-2/full)

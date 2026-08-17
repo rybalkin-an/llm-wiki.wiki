@@ -33,4 +33,4 @@ A small, concrete [[OPC-UA-StateMachines]] instance (`Subtype of FiniteStateMach
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 20: File Transfer)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 20: File Transfer) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-20/full)

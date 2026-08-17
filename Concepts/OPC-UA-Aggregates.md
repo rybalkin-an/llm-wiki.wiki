@@ -40,4 +40,4 @@ Beyond the general [[OPC-UA-HistoricalAccess]] codes: `Raw`/`Calculated`/`Interp
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 13: Aggregates)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 13: Aggregates) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-13/full)

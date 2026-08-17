@@ -44,4 +44,4 @@ A newer, more elaborate layer for semantically linking `EngineeringUnits` to ext
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 8: Data Access)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 8: Data Access) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-8/full)

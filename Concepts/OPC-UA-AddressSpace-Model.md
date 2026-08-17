@@ -88,4 +88,4 @@ Defined here at the model level (`RolePermissions`/`UserRolePermissions`/`Access
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 3: Address Space Model)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 3: Address Space Model) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-3/full)

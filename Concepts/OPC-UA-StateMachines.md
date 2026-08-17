@@ -29,4 +29,4 @@ A later addition covering conditional branching without violating "no new states
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 16: State Machines)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 16: State Machines) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-16/full)

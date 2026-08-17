@@ -37,4 +37,4 @@ A standard `SecuredApplication` XML schema (cert store paths, trust list, reject
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 6: Mappings)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 6: Mappings) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-6/full)

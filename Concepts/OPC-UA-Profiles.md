@@ -23,4 +23,4 @@ A **Facet** is a Profile that isn't meant to stand alone — it covers one speci
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 7: Profiles)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 7: Profiles) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-7/full)

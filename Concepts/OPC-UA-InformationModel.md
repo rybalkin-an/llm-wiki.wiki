@@ -53,4 +53,4 @@ A large catalog; the ones worth remembering:
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 5: Information Model)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 5: Information Model) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-5/full)

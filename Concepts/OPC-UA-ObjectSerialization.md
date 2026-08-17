@@ -25,4 +25,4 @@ The main motivating use case is [[OPC-UA-PubSub]] efficiency: semantic Propertie
 
 ## Sources
 
-- [[2026-08-OPC-UA-Specification-Series]] (Part 25: Object Serialization)
+- [[2026-08-OPC-UA-Specification-Series]] (Part 25: Object Serialization) — [full spec text](https://reference.opcfoundation.org/specs/OPC-10000-25/full)
