@@ -4,7 +4,7 @@ Detailed in Part 10 (1,022 lines — a short, self-contained companion spec) —
 
 ## Program Finite State Machine (PFSM)
 
-Every Program is an instance of `ProgramStateMachineType` (subtype of the generic `FiniteStateMachineType` from Part 16), with four standard states and nine standard transitions:
+Every Program is an instance of `ProgramStateMachineType` (subtype of the generic `FiniteStateMachineType` from [[OPC-UA-StateMachines]], Part 16), with four standard states and nine standard transitions:
 
 | State | Meaning |
 |---|---|

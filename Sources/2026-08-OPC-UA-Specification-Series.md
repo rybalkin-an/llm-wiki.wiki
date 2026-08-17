@@ -26,7 +26,7 @@ Being read and filed in full depth, one part per round, per Aleksei's direction 
 | 13 | OPC-10000-13.md | Aggregates | 1.05.07 | 2026-04-15 | ✅ ingested |
 | 14 | OPC-10000-14.md | PubSub | 1.05.06 | 2025-10-22 | ✅ ingested |
 | 15 | OPC-10000-15.md | Safety | 1.05.04 | 2024-10-15 | ✅ ingested |
-| 16 | OPC-10000-16.md | State Machines | 1.05.04 | 2024-10-15 | not yet |
+| 16 | OPC-10000-16.md | State Machines | 1.05.04 | 2024-10-15 | ✅ ingested |
 | 17 | OPC-10000-17.md | Alias Names | 1.05.07 | 2026-04-15 | not yet |
 | 18 | OPC-10000-18.md | Role-Based Security | 1.05.06 | 2025-10-22 | not yet |
 | 19 | OPC-10000-19.md | Dictionary Reference | 1.05.03 | 2023-12-31 | not yet |
@@ -59,6 +59,7 @@ Foundation: Parts 1–5 (Overview, Security, AddressSpace, Services, Information
 - [[OPC-UA-Aggregates]] — from Part 13
 - [[OPC-UA-PubSub]] — from Part 14
 - [[OPC-UA-Safety]] — from Part 15
+- [[OPC-UA-StateMachines]] — from Part 16
 
 ## Notes
 

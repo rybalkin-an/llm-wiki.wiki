@@ -28,7 +28,7 @@ _(none yet)_
 
 - [[Kafka]] — distributed commit-log messaging system; high throughput, long retention, exactly-once via transactions.
 - [[NATS-JetStream]] — persistence layer on NATS; low latency, simpler ops, subject-based streams.
-- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 15/26 ingested)
+- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 16/26 ingested)
 - [[OPC-UA-Security]] — OPC UA's security model: threat model, SecureChannel/Session layering, PubSub SecurityGroups/SKS, certificate management, zero-trust fit.
 - [[OPC-UA-AddressSpace-Model]] — the Node/Reference/NodeClass meta-model, subtyping & ModellingRules, DataType model, standard EventTypes.
 - [[OPC-UA-Services]] — the ClientServer Service Sets in behavioral detail: Sessions/SecureChannels, MonitoredItem/Subscription model, security handshakes, auditing, redundancy, reconnection.
@@ -43,6 +43,7 @@ _(none yet)_
 - [[OPC-UA-Aggregates]] — standard aggregate functions: Simple vs Interpolated Bounding Values, the Aggregate catalog, interval generation, Aggregate-specific StatusCode bits.
 - [[OPC-UA-PubSub]] — publish-subscribe messaging: DataSet/DataSetMessage/NetworkMessage, message vs transport security, SKS key handshakes, PubSubState machine, transport mappings (UDP/Ethernet/DTLS/MQTT).
 - [[OPC-UA-Safety]] — SIL-rated safety communication over an unreliable "black channel": SafetyProvider/Consumer, SPDU structure, MonitoringNumber/CRC/ID error detection, fail-safe values.
+- [[OPC-UA-StateMachines]] — the generic State/Transition/Cause/Effect/SubStateMachine infrastructure underlying Alarms and Programs, plus the ChoiceState/Guard branching extension.
 
 ## Sources
 

@@ -1,6 +1,6 @@
 # OPC UA Alarms and Conditions
 
-Detailed in Part 9 (4,348 lines) — extends the base Event model from [[OPC-UA-AddressSpace-Model]] into a full industrial alarm-management system, based on ISA 18.2 / IEC 62682. This is one of the richest companion specs and directly relevant to any SCADA/HMI-adjacent integration work.
+Detailed in Part 9 (4,348 lines) — extends the base Event model from [[OPC-UA-AddressSpace-Model]] into a full industrial alarm-management system, based on ISA 18.2 / IEC 62682. Its state models (Condition/Ack/Alarm, Shelving, ExclusiveLimit) are all built on the generic [[OPC-UA-StateMachines]] infrastructure (Part 16). This is one of the richest companion specs and directly relevant to any SCADA/HMI-adjacent integration work.
 
 ## Condition → AcknowledgeableCondition → Alarm
 
