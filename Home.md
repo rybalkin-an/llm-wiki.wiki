@@ -28,7 +28,7 @@ _(none yet)_
 
 - [[Kafka]] — distributed commit-log messaging system; high throughput, long retention, exactly-once via transactions.
 - [[NATS-JetStream]] — persistence layer on NATS; low latency, simpler ops, subject-based streams.
-- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 18/26 ingested)
+- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 19/26 ingested)
 - [[OPC-UA-Security]] — OPC UA's security model: threat model, SecureChannel/Session layering, PubSub SecurityGroups/SKS, certificate management, zero-trust fit.
 - [[OPC-UA-AddressSpace-Model]] — the Node/Reference/NodeClass meta-model, subtyping & ModellingRules, DataType model, standard EventTypes.
 - [[OPC-UA-Services]] — the ClientServer Service Sets in behavioral detail: Sessions/SecureChannels, MonitoredItem/Subscription model, security handshakes, auditing, redundancy, reconnection.
@@ -46,6 +46,7 @@ _(none yet)_
 - [[OPC-UA-StateMachines]] — the generic State/Transition/Cause/Effect/SubStateMachine infrastructure underlying Alarms and Programs, plus the ChoiceState/Guard branching extension.
 - [[OPC-UA-AliasNames]] — DNS-like tag-name lookup: AliasNameType/AliasNameCategoryType, FindAlias, aggregation across Servers/GDS, PubSub-based change notification.
 - [[OPC-UA-RoleBasedSecurity]] — Role-grant configuration: IdentityMappingRules (incl. OAuth2 role/group claims), Application/Endpoint restrictions, and the local user-account/password model.
+- [[OPC-UA-DictionaryReference]] — linking Nodes to external semantic dictionaries (IEC CDD, ECLASS) via IRDI/URI dictionary entries and HasDictionaryEntry.
 
 ## Sources
 
