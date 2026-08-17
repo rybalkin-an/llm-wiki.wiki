@@ -62,7 +62,7 @@ Optional, centralized services that become valuable once a system has more than 
 - **KeyCredential management** — centralized identifier+secret management for external entity access
 - **Authorization services** — delegate user auth/role assignment to an external server (e.g. OAuth2), roles in Part 18
 - **Device Onboarding** — verify device authenticity before network provisioning — Part 21
-- **Alias Names** — well-known lookup name ("Tag Name") for any Node, aggregable across Servers — Part 17
+- **Alias Names** — well-known lookup name ("Tag Name") for any Node, aggregable across Servers — see [[OPC-UA-AliasNames]] (Part 17)
 - **Security Key Service (SKS)** — manages keys securing PubSub messages, may be centralized across a Publisher/Subscriber group — see [[OPC-UA-PubSub]] (Part 14)
 
 ## Redundancy
