@@ -16,7 +16,7 @@ Being read and filed in full depth, one part per round, per Aleksei's direction 
 | 3 | OPC-10000-3.md | Address Space Model | 1.05.06 | 2025-10-22 | ✅ ingested |
 | 4 | OPC-10000-4.md | Services | 1.05.07 | 2026-04-15 | ✅ ingested |
 | 5 | OPC-10000-5.md | Information Model | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 6 | OPC-10000-6.md | Mappings | | | not yet |
+| 6 | OPC-10000-6.md | Mappings | 1.05.07 | 2026-04-15 | ✅ ingested |
 | 7 | OPC-10000-7.md | Profiles | | | not yet |
 | 8 | OPC-10000-8.md | Data Access | | | not yet |
 | 9 | OPC-10000-9.md | Alarms and Conditions | | | not yet |
@@ -49,6 +49,7 @@ Foundation: Parts 1–5 (Overview, Security, AddressSpace, Services, Information
 - [[OPC-UA-AddressSpace-Model]] — from Part 3
 - [[OPC-UA-Services]] — from Part 4
 - [[OPC-UA-InformationModel]] — from Part 5
+- [[OPC-UA-Mappings]] — from Part 6
 
 ## Notes
 

@@ -30,6 +30,10 @@ Objects represent physical or abstract system elements (a sensor, a subsystem) i
 - **Session** — application-level, per-user logical connection, layered on top of exactly one SecureChannel. Holds state: Subscriptions, user credentials, continuation points. Independent of the underlying transport — a dropped TCP connection doesn't necessarily kill the Session.
 - **Profiles** — named capability subsets (including which security policies/algorithms) a Server claims conformance to; Clients discover a Server's Profiles and adapt. Full detail in [[OPC-UA-Security]] (Part 2) and Part 7.
 
+## Mappings (wire-level, Part 6)
+
+DataEncoding (Binary/XML/JSON) × SecurityProtocol × TransportProtocol (opc.tcp/HTTPS/WebSockets) combine into a StackProfile; two applications need a shared StackProfile to talk to each other. Full detail in [[OPC-UA-Mappings]].
+
 ## Service Sets (ClientServer interface, detailed in [[OPC-UA-Services]] — Part 4)
 
 - **Discovery** — find Servers and read their security config
