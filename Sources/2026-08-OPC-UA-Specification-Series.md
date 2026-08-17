@@ -1,0 +1,52 @@
+# OPC UA Specification Series (OPC 10000, parts 1–26)
+
+**Raw source:** `raw/assets/opc-ua-specs/` (26 files, `OPC-10000-<n>.md`)
+**Tags:** opc-ua, industrial-automation, iiot, standards, cybus
+
+The full official OPC Foundation OPC 10000 series — the OPC Unified Architecture (OPC UA) standard, spec version 1.15. ~64,000 lines across 26 parts, being ingested one part at a time into the [[OPC-UA-Overview]] concept tree.
+
+Being read and filed in full depth, one part per round, per Aleksei's direction (2026-08-17).
+
+## Parts
+
+| # | File | Title | Version | Published | Status |
+|---|------|-------|---------|-----------|--------|
+| 1 | OPC-10000-1.md | Overview and Concepts | 1.05.06 | 2025-10-22 | ✅ ingested |
+| 2 | OPC-10000-2.md | Security Model | | | not yet |
+| 3 | OPC-10000-3.md | Address Space Model | | | not yet |
+| 4 | OPC-10000-4.md | Services | | | not yet |
+| 5 | OPC-10000-5.md | Information Model | | | not yet |
+| 6 | OPC-10000-6.md | Mappings | | | not yet |
+| 7 | OPC-10000-7.md | Profiles | | | not yet |
+| 8 | OPC-10000-8.md | Data Access | | | not yet |
+| 9 | OPC-10000-9.md | Alarms and Conditions | | | not yet |
+| 10 | OPC-10000-10.md | Programs | 1.05.00 | 2021-10-15 | not yet |
+| 11 | OPC-10000-11.md | Historical Access | 1.05.04 | 2024-10-15 | not yet |
+| 12 | OPC-10000-12.md | Discovery and Global Services | 1.05.07 | 2026-04-15 | not yet |
+| 13 | OPC-10000-13.md | Aggregates | 1.05.07 | 2026-04-15 | not yet |
+| 14 | OPC-10000-14.md | PubSub | 1.05.06 | 2025-10-22 | not yet |
+| 15 | OPC-10000-15.md | Safety | 1.05.04 | 2024-10-15 | not yet |
+| 16 | OPC-10000-16.md | State Machines | 1.05.04 | 2024-10-15 | not yet |
+| 17 | OPC-10000-17.md | Alias Names | 1.05.07 | 2026-04-15 | not yet |
+| 18 | OPC-10000-18.md | Role-Based Security | 1.05.06 | 2025-10-22 | not yet |
+| 19 | OPC-10000-19.md | Dictionary Reference | 1.05.03 | 2023-12-31 | not yet |
+| 20 | OPC-10000-20.md | File Transfer | 1.05.06 | 2025-10-22 | not yet |
+| 21 | OPC-10000-21.md | Device Onboarding | 1.05.04 | 2024-10-15 | not yet |
+| 22 | OPC-10000-22.md | Base Network Model | 1.05.04 | 2024-10-15 | not yet |
+| 23 | OPC-10000-23.md | Common ReferenceTypes | 1.05.02 | 2022-11-01 | not yet |
+| 24 | OPC-10000-24.md | Scheduler | 1.05.02 | 2022-11-01 | not yet |
+| 25 | OPC-10000-25.md | Object Serialization | 1.05.06 | 2025-10-22 | not yet |
+| 26 | OPC-10000-26.md | LogObject | 1.05.07 | 2026-04-15 | not yet |
+
+## Reading order
+
+Foundation: Parts 1–5 (Overview, Security, AddressSpace, Services, Information Model) before the rest — this is the order recommended by Part 1 itself. Parts 6+ extend or specialize the core model.
+
+## Concept pages fed by this source
+
+- [[OPC-UA-Overview]] — from Part 1
+
+## Notes
+
+- This is a standards document, not a personal-opinion article — summaries here should track the spec's actual normative content, not editorialize.
+- No conflicts with existing wiki content (first OPC UA source).

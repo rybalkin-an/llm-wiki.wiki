@@ -1,0 +1,68 @@
+# OPC UA (OPC Unified Architecture)
+
+Platform-independent standard for industrial information exchange — from plant-floor PLCs/sensors up through SCADA/DCS, MES/ERP, and cloud analytics (IIoT, M2M). Successor to OPC Classic (COM-based DA/HDA/A&E), designed so existing OPC Classic data maps cleanly onto UA. Defined as a 26-part spec series, OPC 10000; see [[2026-08-OPC-UA-Specification-Series]] for the full part list.
+
+## Two complementary interaction models
+
+- **ClientServer** — request/response Services plus Subscriptions for async Notifications. A Client calls a Server; Servers can themselves act as Clients of other Servers (peer-to-peer or layered/chained aggregation).
+- **PubSub** — Publishers send messages to a Message Oriented Middleware without knowing who (if anyone) subscribes; Subscribers express interest without knowing the Publisher. Decoupled, used for high-speed real-time dissemination, edge-to-cloud streaming, and peer-to-peer controller communication. Detailed in Part 14 — see [[OPC-UA-PubSub]] (not yet written).
+
+Both models share the same underlying Information Model — a typical pattern is ClientServer for configuration/control/on-demand access, PubSub for the continuous real-time data stream.
+
+## AddressSpace (core data model)
+
+The set of information a Server exposes to Clients, modeled as a graph — not just a hierarchy — of **Nodes** connected by **References**:
+
+- **Node** — fundamental unit of the AddressSpace. Typed via a **NodeClass** (Object, ObjectType, Variable, Method, ReferenceType, etc.); the Base NodeClass defines Attributes common to all Nodes (id, name, description).
+- **Attribute** — primitive characteristic of a Node; the *only* thing in the AddressSpace that actually holds a data value. A Variable Node's `Value` Attribute is a common example.
+- **Reference** — named, typed pointer from one Node to another (e.g. "A contains B"); ReferenceTypes give References their semantics.
+- **View** — a Server-defined subset of the AddressSpace, used to restrict what's visible/navigable for a given Client use case. Default View = entire AddressSpace.
+
+Full detail is in Part 3 — see [[OPC-UA-AddressSpace-Model]] (not yet written).
+
+## Object model
+
+Objects represent physical or abstract system elements (a sensor, a subsystem) in terms of their Variables, Methods, and Events, plus relationships to other Objects. ObjectTypes provide type definitions (subclassable, definable by standards bodies, vendors, or end users), letting Clients with no preprogrammed knowledge discover data formats at runtime via the AddressSpace.
+
+## Security model
+
+- **SecureChannel** — transport-level, long-running, cert-based (X.509) connection between one Client and one Server; carries the negotiated encryption/signing keys. Typically implemented by the communication stack, not the application itself.
+- **Session** — application-level, per-user logical connection, layered on top of exactly one SecureChannel. Holds state: Subscriptions, user credentials, continuation points. Independent of the underlying transport — a dropped TCP connection doesn't necessarily kill the Session.
+- **Profiles** — named capability subsets (including which security policies/algorithms) a Server claims conformance to; Clients discover a Server's Profiles and adapt. Full detail in Part 2/Part 7 — see [[OPC-UA-Security]] (not yet written).
+
+## Service Sets (ClientServer interface, detailed in Part 4)
+
+- **Discovery** — find Servers and read their security config
+- **SecureChannel** — negotiate the secure transport connection
+- **Session** — establish the per-user application connection
+- **NodeManagement** — add/modify/delete AddressSpace Nodes
+- **View** — browse/navigate a View's Node hierarchy and References
+- **Attribute** — read/write Attribute values
+- **Method** — invoke Methods (function calls scoped to an Object; discovered via browsing)
+- **MonitoredItem** — Client-created entities that sample a Variable/Attribute/EventNotifier and generate Notifications on change; each is assigned to a Subscription and has its own sample rate and filter
+- **Subscription** — Server-side endpoint that periodically publishes queued Notifications to a Client; survives independently of the Client Session that created it (a second/redundant Client can pick up the same Subscription); has a renewable lifetime and keep-alive/sequence-number-based loss detection
+
+## PubSub mechanics (Part 14 preview)
+
+`DataSet` (named data values) → `DataSetMessage` (immutable payload) → `NetworkMessage` (payload + routing/security/filtering headers). Two Message Oriented Middleware variants:
+- **Broker-less** — network-routed datagrams (e.g. UDP multicast)
+- **Broker-based** — standard messaging protocols (AMQP, MQTT) via a Broker, which may translate between Publisher/Subscriber protocols
+
+## Global services (centralized, cross-Application concerns)
+
+Optional, centralized services that become valuable once a system has more than a handful of Applications — each detailed in its own later part:
+- **Discovery** — LDS (Local Discovery Server), LDS-ME (multicast extension), GDS (Global Discovery Server) — Part 12
+- **Certificate management** — centralized X.509 trust/revocation/renewal — Part 12
+- **KeyCredential management** — centralized identifier+secret management for external entity access — Part 12
+- **Authorization services** — delegate user auth/role assignment to an external server (e.g. OAuth2) — Part 12, roles in Part 18
+- **Device Onboarding** — verify device authenticity before network provisioning — Part 21
+- **Alias Names** — well-known lookup name ("Tag Name") for any Node, aggregable across Servers — Part 17
+- **Security Key Service (SKS)** — manages keys securing PubSub messages, may be centralized across a Publisher/Subscriber group — Part 14
+
+## Redundancy
+
+Standardized Client, Server, and Network redundancy for high availability/fault tolerance/load balancing (Part 4). Two Server redundancy modes: transparent and non-transparent; non-transparent also supports client-controlled load balancing via a Server's `ServiceLevel`.
+
+## Sources
+
+- [[2026-08-OPC-UA-Specification-Series]] (Part 1: Overview and Concepts)

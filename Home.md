@@ -28,7 +28,9 @@ _(none yet)_
 
 - [[Kafka]] — distributed commit-log messaging system; high throughput, long retention, exactly-once via transactions.
 - [[NATS-JetStream]] — persistence layer on NATS; low latency, simpler ops, subject-based streams.
+- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 1/26 ingested)
 
 ## Sources
 
 - [[2025-11-Kafka-vs-NATS-JetStream]] — article comparing Kafka and NATS JetStream architecture, delivery semantics, and performance.
+- [[2026-08-OPC-UA-Specification-Series]] — full OPC 10000 (OPC UA) spec series, 26 parts, being ingested one part at a time.
