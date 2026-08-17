@@ -28,7 +28,7 @@ Objects represent physical or abstract system elements (a sensor, a subsystem) i
 
 - **SecureChannel** — transport-level, long-running, cert-based (X.509) connection between one Client and one Server; carries the negotiated encryption/signing keys. Typically implemented by the communication stack, not the application itself.
 - **Session** — application-level, per-user logical connection, layered on top of exactly one SecureChannel. Holds state: Subscriptions, user credentials, continuation points. Independent of the underlying transport — a dropped TCP connection doesn't necessarily kill the Session.
-- **Profiles** — named capability subsets (including which security policies/algorithms) a Server claims conformance to; Clients discover a Server's Profiles and adapt. Full detail in Part 2/Part 7 — see [[OPC-UA-Security]] (not yet written).
+- **Profiles** — named capability subsets (including which security policies/algorithms) a Server claims conformance to; Clients discover a Server's Profiles and adapt. Full detail in [[OPC-UA-Security]] (Part 2) and Part 7.
 
 ## Service Sets (ClientServer interface, detailed in Part 4)
 
