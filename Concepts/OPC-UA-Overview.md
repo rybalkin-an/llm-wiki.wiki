@@ -22,7 +22,7 @@ Full detail is in [[OPC-UA-AddressSpace-Model]] (Part 3).
 
 ## Object model
 
-Objects represent physical or abstract system elements (a sensor, a subsystem) in terms of their Variables, Methods, and Events, plus relationships to other Objects. ObjectTypes provide type definitions (subclassable, definable by standards bodies, vendors, or end users), letting Clients with no preprogrammed knowledge discover data formats at runtime via the AddressSpace. The standardized skeleton every Server exposes (Root/Objects/Types/Views, the Server Object's capabilities and diagnostics) is detailed in [[OPC-UA-InformationModel]] (Part 5). The instrumentation-specific VariableTypes built on top of this (analog/discrete/array DataItems, engineering units, data-quality codes) are detailed in [[OPC-UA-DataAccess]] (Part 8).
+Objects represent physical or abstract system elements (a sensor, a subsystem) in terms of their Variables, Methods, and Events, plus relationships to other Objects. ObjectTypes provide type definitions (subclassable, definable by standards bodies, vendors, or end users), letting Clients with no preprogrammed knowledge discover data formats at runtime via the AddressSpace. The standardized skeleton every Server exposes (Root/Objects/Types/Views, the Server Object's capabilities and diagnostics) is detailed in [[OPC-UA-InformationModel]] (Part 5). The instrumentation-specific VariableTypes built on top of this (analog/discrete/array DataItems, engineering units, data-quality codes) are detailed in [[OPC-UA-DataAccess]] (Part 8). Industrial alarm management (Conditions, Acknowledgement, Shelving, the Alarm type catalog) is detailed in [[OPC-UA-AlarmsAndConditions]] (Part 9).
 
 ## Security model
 
