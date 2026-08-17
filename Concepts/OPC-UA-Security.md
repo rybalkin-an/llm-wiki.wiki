@@ -40,7 +40,7 @@ Two variants (detailed further in [[OPC-UA-PubSub]]):
 
 - **Application Authentication** — every ApplicationInstance has an `ApplicationInstanceCertificate` (X.509 v3), exchanged at SecureChannel establishment, checked against a **TrustList**.
 - **User Authentication** — via `UserIdentityToken`: username/password, X.509 certificate, or JWT. Certificate-based tokens use a challenge-response (Server-issued Nonce, Client signs it in `ActivateSession`).
-- **Authorization** — via [[OPC-UA-Roles]] (not yet written; Part 18 detail) — Permissions assigned to Roles, Roles granted to Clients based on Session/connection info (user auth, app auth, security mode, transport can all restrict which Roles apply). Standard Roles: SecurityAdmin, ConfigureAdmin, Supervisor, Engineer, Operator, Observer, AuthenticatedUser.
+- **Authorization** — via [[OPC-UA-RoleBasedSecurity]] (Part 18 detail) — Permissions assigned to Roles, Roles granted to Clients based on Session/connection info (user auth, app auth, security mode, transport can all restrict which Roles apply). Standard Roles: SecurityAdmin, ConfigureAdmin, Supervisor, Engineer, Operator, Observer, AuthenticatedUser.
 - **OAuth2/JWT** — AccessTokens (JWTs) from an external AuthorizationService can carry role claims; a GDS can host this AuthorizationService.
 
 ## Certificate management

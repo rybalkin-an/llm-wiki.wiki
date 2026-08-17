@@ -74,7 +74,7 @@ ReferenceType hierarchy (all standard ones are subtypes of the abstract root `Re
 
 ## Roles
 
-Defined here at the model level (`RolePermissions`/`UserRolePermissions`/`AccessRestrictions` Attributes, `DefaultRolePermissions`/`DefaultUserRolePermissions` namespace-wide fallback) — full Role concept, well-known Roles table, and worked examples are in [[OPC-UA-Security]] (Part 18 has the normative Role-based security model).
+Defined here at the model level (`RolePermissions`/`UserRolePermissions`/`AccessRestrictions` Attributes, `DefaultRolePermissions`/`DefaultUserRolePermissions` namespace-wide fallback) — full Role concept, well-known Roles table, and worked examples are in [[OPC-UA-Security]]; the normative Role-grant configuration mechanics (IdentityMappingRules, Application/Endpoint restrictions, user management) are in [[OPC-UA-RoleBasedSecurity]] (Part 18).
 
 ## Standard EventTypes
 
