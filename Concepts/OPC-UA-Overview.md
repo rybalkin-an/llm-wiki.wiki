@@ -42,7 +42,7 @@ DataEncoding (Binary/XML/JSON) × SecurityProtocol × TransportProtocol (opc.tcp
 - **NodeManagement** — add/modify/delete AddressSpace Nodes
 - **View** — browse/navigate a View's Node hierarchy and References
 - **Attribute** — read/write Attribute values
-- **Method** — invoke Methods (function calls scoped to an Object; discovered via browsing)
+- **Method** — invoke Methods (function calls scoped to an Object; discovered via browsing). For complex, stateful, long-running Functions (start/pause/resume/abort with progress reporting), see [[OPC-UA-Programs]] (Part 10).
 - **MonitoredItem** — Client-created entities that sample a Variable/Attribute/EventNotifier and generate Notifications on change; each is assigned to a Subscription and has its own sample rate and filter
 - **Subscription** — Server-side endpoint that periodically publishes queued Notifications to a Client; survives independently of the Client Session that created it (a second/redundant Client can pick up the same Subscription); has a renewable lifetime and keep-alive/sequence-number-based loss detection
 
