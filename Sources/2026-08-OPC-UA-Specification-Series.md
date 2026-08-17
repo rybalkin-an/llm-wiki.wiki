@@ -31,12 +31,12 @@ Being read and filed in full depth, one part per round, per Aleksei's direction 
 | 18 | OPC-10000-18.md | Role-Based Security | 1.05.06 | 2025-10-22 | ✅ ingested |
 | 19 | OPC-10000-19.md | Dictionary Reference | 1.05.03 | 2023-12-31 | ✅ ingested |
 | 20 | OPC-10000-20.md | File Transfer | 1.05.06 | 2025-10-22 | ✅ ingested |
-| 21 | OPC-10000-21.md | Device Onboarding | 1.05.04 | 2024-10-15 | not yet |
-| 22 | OPC-10000-22.md | Base Network Model | 1.05.04 | 2024-10-15 | not yet |
-| 23 | OPC-10000-23.md | Common ReferenceTypes | 1.05.02 | 2022-11-01 | not yet |
-| 24 | OPC-10000-24.md | Scheduler | 1.05.02 | 2022-11-01 | not yet |
-| 25 | OPC-10000-25.md | Object Serialization | 1.05.06 | 2025-10-22 | not yet |
-| 26 | OPC-10000-26.md | LogObject | 1.05.07 | 2026-04-15 | not yet |
+| 21 | OPC-10000-21.md | Device Onboarding | 1.05.04 | 2024-10-15 | ✅ ingested |
+| 22 | OPC-10000-22.md | Base Network Model | 1.05.04 | 2024-10-15 | ✅ ingested |
+| 23 | OPC-10000-23.md | Common ReferenceTypes | 1.05.02 | 2022-11-01 | ✅ ingested |
+| 24 | OPC-10000-24.md | Scheduler | 1.05.02 | 2022-11-01 | ✅ ingested |
+| 25 | OPC-10000-25.md | Object Serialization | 1.05.06 | 2025-10-22 | ✅ ingested |
+| 26 | OPC-10000-26.md | LogObject | 1.05.07 | 2026-04-15 | ✅ ingested |
 
 ## Reading order
 
@@ -64,8 +64,15 @@ Foundation: Parts 1–5 (Overview, Security, AddressSpace, Services, Information
 - [[OPC-UA-RoleBasedSecurity]] — from Part 18
 - [[OPC-UA-DictionaryReference]] — from Part 19
 - [[OPC-UA-FileTransfer]] — from Part 20
+- [[OPC-UA-DeviceOnboarding]] — from Part 21
+- [[OPC-UA-BaseNetworkModel]] — from Part 22
+- [[OPC-UA-CommonReferenceTypes]] — from Part 23
+- [[OPC-UA-Scheduler]] — from Part 24
+- [[OPC-UA-ObjectSerialization]] — from Part 25
+- [[OPC-UA-LogObject]] — from Part 26
 
 ## Notes
 
 - This is a standards document, not a personal-opinion article — summaries here should track the spec's actual normative content, not editorialize.
 - No conflicts with existing wiki content (first OPC UA source).
+- All 26 parts now ingested (2026-08-17). Part 26 (LogObject) is the newest and self-flagged as experimental/limited-implementation — treat its content as more likely to change in a future spec revision than the other 25 parts.

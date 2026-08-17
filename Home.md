@@ -28,7 +28,7 @@ _(none yet)_
 
 - [[Kafka]] — distributed commit-log messaging system; high throughput, long retention, exactly-once via transactions.
 - [[NATS-JetStream]] — persistence layer on NATS; low latency, simpler ops, subject-based streams.
-- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 20/26 ingested)
+- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (full 26-part series ingested)
 - [[OPC-UA-Security]] — OPC UA's security model: threat model, SecureChannel/Session layering, PubSub SecurityGroups/SKS, certificate management, zero-trust fit.
 - [[OPC-UA-AddressSpace-Model]] — the Node/Reference/NodeClass meta-model, subtyping & ModellingRules, DataType model, standard EventTypes.
 - [[OPC-UA-Services]] — the ClientServer Service Sets in behavioral detail: Sessions/SecureChannels, MonitoredItem/Subscription model, security handshakes, auditing, redundancy, reconnection.
@@ -48,6 +48,12 @@ _(none yet)_
 - [[OPC-UA-RoleBasedSecurity]] — Role-grant configuration: IdentityMappingRules (incl. OAuth2 role/group claims), Application/Endpoint restrictions, and the local user-account/password model.
 - [[OPC-UA-DictionaryReference]] — linking Nodes to external semantic dictionaries (IEC CDD, ECLASS) via IRDI/URI dictionary entries and HasDictionaryEntry.
 - [[OPC-UA-FileTransfer]] — moving whole files through the AddressSpace: FileType's Open/Read/Write/Close Method API, FileDirectoryType file-system trees, and the temporary-file handshake for atomic config/firmware transfers.
+- [[OPC-UA-DeviceOnboarding]] — physical Device lifecycle: DeviceIdentity Certificates, signed Tickets surviving supply-chain custody transfers, Pull/Push authentication (TOFU), FDO integration.
+- [[OPC-UA-BaseNetworkModel]] — exposing the network layer itself: IETF/IEEE Interfaces for network ports, TSN Talker/Listener stream reservation, priority (PCP/DSCP) mapping, LLDP topology discovery.
+- [[OPC-UA-CommonReferenceTypes]] — reusable cross-companion-spec ReferenceTypes (execution, control, physical hardware, same-entity equivalence) plus the ReferenceDescription metadata/refinement mechanism.
+- [[OPC-UA-Scheduler]] — Calendar/Schedule Information Model: weekly + exception schedules with priority resolution, wildcard date matching, Write-Variable/Call-Method actions.
+- [[OPC-UA-ObjectSerialization]] — collapsing an AddressSpace subtree into one atomic-read/write Structure Value; scope filtering, and stripping constant metadata out of PubSub DataSets.
+- [[OPC-UA-LogObject]] — standard diagnostic log retrieval (GetRecords, paging, severity), OpenTelemetry-style distributed TraceContext, and Event-to-LogRecord collection. (newest/experimental part)
 
 ## Sources
 

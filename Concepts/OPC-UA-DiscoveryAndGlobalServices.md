@@ -42,6 +42,10 @@ Concretizes [[OPC-UA-Services]]'s Indirect/Direct Authorization Service handshak
 - **Explicit** — the Client instead passes a `UserIdentityToken` directly in the `FinishRequestToken` call itself (no separate authenticated Session with the Authorization Server needed) — usable even via session-less Method calls.
 - **Chained** — same as Explicit, but the `UserIdentityToken` handed to the Authorization Server is itself an AccessToken freshly obtained from a separate Identity Provider — the pattern for "IT already manages who-the-user-is; the Authorization Server's only job is mapping that identity onto system-specific Roles."
 
+## Related
+
+- [[OPC-UA-DeviceOnboarding]] (Part 21) reuses this Pull/Push Certificate machinery one layer up the stack, for authenticating a physical Device before its Applications ever reach this Certificate-management step.
+
 ## Sources
 
 - [[2026-08-OPC-UA-Specification-Series]] (Part 12: Discovery and Global Services)
