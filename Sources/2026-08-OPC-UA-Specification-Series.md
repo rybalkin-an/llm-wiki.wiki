@@ -30,7 +30,7 @@ Being read and filed in full depth, one part per round, per Aleksei's direction 
 | 17 | OPC-10000-17.md | Alias Names | 1.05.07 | 2026-04-15 | ✅ ingested |
 | 18 | OPC-10000-18.md | Role-Based Security | 1.05.06 | 2025-10-22 | ✅ ingested |
 | 19 | OPC-10000-19.md | Dictionary Reference | 1.05.03 | 2023-12-31 | ✅ ingested |
-| 20 | OPC-10000-20.md | File Transfer | 1.05.06 | 2025-10-22 | not yet |
+| 20 | OPC-10000-20.md | File Transfer | 1.05.06 | 2025-10-22 | ✅ ingested |
 | 21 | OPC-10000-21.md | Device Onboarding | 1.05.04 | 2024-10-15 | not yet |
 | 22 | OPC-10000-22.md | Base Network Model | 1.05.04 | 2024-10-15 | not yet |
 | 23 | OPC-10000-23.md | Common ReferenceTypes | 1.05.02 | 2022-11-01 | not yet |
@@ -63,6 +63,7 @@ Foundation: Parts 1–5 (Overview, Security, AddressSpace, Services, Information
 - [[OPC-UA-AliasNames]] — from Part 17
 - [[OPC-UA-RoleBasedSecurity]] — from Part 18
 - [[OPC-UA-DictionaryReference]] — from Part 19
+- [[OPC-UA-FileTransfer]] — from Part 20
 
 ## Notes
 
