@@ -54,11 +54,11 @@ DataEncoding (Binary/XML/JSON) × SecurityProtocol × TransportProtocol (opc.tcp
 
 ## Global services (centralized, cross-Application concerns)
 
-Optional, centralized services that become valuable once a system has more than a handful of Applications — each detailed in its own later part:
-- **Discovery** — LDS (Local Discovery Server), LDS-ME (multicast extension), GDS (Global Discovery Server) — Part 12
-- **Certificate management** — centralized X.509 trust/revocation/renewal — Part 12
-- **KeyCredential management** — centralized identifier+secret management for external entity access — Part 12
-- **Authorization services** — delegate user auth/role assignment to an external server (e.g. OAuth2) — Part 12, roles in Part 18
+Optional, centralized services that become valuable once a system has more than a handful of Applications — full detail in [[OPC-UA-DiscoveryAndGlobalServices]] (Part 12):
+- **Discovery** — LDS (Local Discovery Server), LDS-ME (multicast extension), GDS (Global Discovery Server)
+- **Certificate management** — centralized X.509 trust/revocation/renewal, via Pull (app polls the CertificateManager) or Push (CertificateManager calls the app) models
+- **KeyCredential management** — centralized identifier+secret management for external entity access
+- **Authorization services** — delegate user auth/role assignment to an external server (e.g. OAuth2), roles in Part 18
 - **Device Onboarding** — verify device authenticity before network provisioning — Part 21
 - **Alias Names** — well-known lookup name ("Tag Name") for any Node, aggregable across Servers — Part 17
 - **Security Key Service (SKS)** — manages keys securing PubSub messages, may be centralized across a Publisher/Subscriber group — Part 14
