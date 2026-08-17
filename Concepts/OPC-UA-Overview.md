@@ -18,7 +18,7 @@ The set of information a Server exposes to Clients, modeled as a graph — not j
 - **Reference** — named, typed pointer from one Node to another (e.g. "A contains B"); ReferenceTypes give References their semantics.
 - **View** — a Server-defined subset of the AddressSpace, used to restrict what's visible/navigable for a given Client use case. Default View = entire AddressSpace.
 
-Full detail is in Part 3 — see [[OPC-UA-AddressSpace-Model]] (not yet written).
+Full detail is in [[OPC-UA-AddressSpace-Model]] (Part 3).
 
 ## Object model
 
