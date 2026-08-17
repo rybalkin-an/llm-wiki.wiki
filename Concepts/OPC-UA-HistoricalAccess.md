@@ -21,7 +21,7 @@ Attached to any `HistoricalDataNode` via `HasHistoricalConfiguration`, describin
 
 `HistoryRead` (from [[OPC-UA-Services]]) takes an extensible `HistoryReadDetails` parameter that selects the actual operation:
 - **`ReadRawModifiedDetails`** — raw stored values (or, with `isReadModified=TRUE`, the modification history of edited values instead).
-- **`ReadProcessedDetails`** — computed Aggregates over a time domain (min/max/average/etc. — see [[OPC-UA-Aggregates]] for the actual functions, not yet written).
+- **`ReadProcessedDetails`** — computed Aggregates over a time domain (min/max/average/etc. — see [[OPC-UA-Aggregates]] for the actual functions).
 - **`ReadAtTimeDetails`** — values at specific requested timestamps (interpolated if nothing was stored exactly there).
 - **`ReadEventDetails`/`ReadEventDetails2`** — historical Events matching an `EventFilter`+time domain; `ReadEventDetails2` adds a modified-Events variant.
 - **`ReadAnnotationDataDetails`** — reads Annotations (free-text notes attached to specific historical points, e.g. "sensor recalibrated here") via the same `Annotations` Property mechanism, accessible either directly or by first reading raw-modified data to discover which timestamps carry an annotation flag.

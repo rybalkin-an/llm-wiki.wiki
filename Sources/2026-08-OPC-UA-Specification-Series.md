@@ -23,7 +23,7 @@ Being read and filed in full depth, one part per round, per Aleksei's direction 
 | 10 | OPC-10000-10.md | Programs | 1.05.00 | 2021-10-15 | ✅ ingested |
 | 11 | OPC-10000-11.md | Historical Access | 1.05.04 | 2024-10-15 | ✅ ingested |
 | 12 | OPC-10000-12.md | Discovery and Global Services | 1.05.07 | 2026-04-15 | ✅ ingested |
-| 13 | OPC-10000-13.md | Aggregates | 1.05.07 | 2026-04-15 | not yet |
+| 13 | OPC-10000-13.md | Aggregates | 1.05.07 | 2026-04-15 | ✅ ingested |
 | 14 | OPC-10000-14.md | PubSub | 1.05.06 | 2025-10-22 | not yet |
 | 15 | OPC-10000-15.md | Safety | 1.05.04 | 2024-10-15 | not yet |
 | 16 | OPC-10000-16.md | State Machines | 1.05.04 | 2024-10-15 | not yet |
@@ -56,6 +56,7 @@ Foundation: Parts 1–5 (Overview, Security, AddressSpace, Services, Information
 - [[OPC-UA-Programs]] — from Part 10
 - [[OPC-UA-HistoricalAccess]] — from Part 11
 - [[OPC-UA-DiscoveryAndGlobalServices]] — from Part 12
+- [[OPC-UA-Aggregates]] — from Part 13
 
 ## Notes
 
