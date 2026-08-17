@@ -28,9 +28,10 @@ _(none yet)_
 
 - [[Kafka]] — distributed commit-log messaging system; high throughput, long retention, exactly-once via transactions.
 - [[NATS-JetStream]] — persistence layer on NATS; low latency, simpler ops, subject-based streams.
-- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 3/26 ingested)
+- [[OPC-UA-Overview]] — industrial automation interop standard; AddressSpace/Node/Reference model, ClientServer + PubSub, security, Service Sets. (in progress, part 4/26 ingested)
 - [[OPC-UA-Security]] — OPC UA's security model: threat model, SecureChannel/Session layering, PubSub SecurityGroups/SKS, certificate management, zero-trust fit.
 - [[OPC-UA-AddressSpace-Model]] — the Node/Reference/NodeClass meta-model, subtyping & ModellingRules, DataType model, standard EventTypes.
+- [[OPC-UA-Services]] — the ClientServer Service Sets in behavioral detail: Sessions/SecureChannels, MonitoredItem/Subscription model, security handshakes, auditing, redundancy, reconnection.
 
 ## Sources
 
